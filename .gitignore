@@ -1,0 +1,5 @@
+*.skill
+.DS_Store
+wbs.json
+__pycache__/
+*.pyc
